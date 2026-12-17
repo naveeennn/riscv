@@ -1,0 +1,17 @@
+# Simulation work folder created by sim/run_sim.bat
+sim/work/
+
+# Vivado / xsim generated files
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+.Xil/
+xsim.dir/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
